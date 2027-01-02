@@ -64,23 +64,147 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Knowlify is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+Knowlify is a Y Combinator-backed, AI-native Meta ads agency that researches, scripts, produces and edits new video ads for Facebook and Instagram every week, improves them from performance data, and can also manage a client's ad account. It also publishes the Knowlify Training API and an MCP connector for AI assistants, used to create and edit Training and Marketing videos, list video and edit jobs, search past video chats and retrieve website brand context, authenticated per personal or organization workspace.
 
-**Areas:** Company
+**Areas:** Company · Advertising · Video · Artificial Intelligence · Marketing · Meta Ads · Video Generation · MCP
 
 ## Knowlify on APIs.io
 
 Everything profiled for Knowlify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/knowlify/](https://apis.io/providers/knowlify/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Knowlify Training API](https://apis.io/apis/knowlify/knowlify-training-api/) — REST API for creating and editing Training videos and retrieving website brand context (queue 1-3 videos, poll, cancel, retry, answer clarifications, submit…
+- [Knowlify Marketing Video API](https://apis.io/apis/knowlify/knowlify-marketing-video-api/) — Create, edit, translate and manage Marketing videos through the Knowlify MCP server and API (marketing actors, marketing video and edit jobs under…
+- [Knowlify API](https://apis.io/apis/knowlify/knowlify-api/) — Knowlify API as documented publicly. Contract generated from the documentation by API Evangelist (2027-01-02); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1MarketingVideosUuidResponse](https://apis.io/schemas/knowlify/knowlify-get-v1-marketing-videos-uuid-response/)
+- [PostV1MarketingVideosResponse](https://apis.io/schemas/knowlify/knowlify-post-v1-marketing-videos-response/)
+- [PostV1VideosRequest](https://apis.io/schemas/knowlify/knowlify-post-v1-videos-request/)
+- [PostV1VideosResponse](https://apis.io/schemas/knowlify/knowlify-post-v1-videos-response/)
+- [PostV1VideosUuidClarificationRequest](https://apis.io/schemas/knowlify/knowlify-post-v1-videos-uuid-clarification-request/)
+- [PostV1VideosUuidRetryResponse](https://apis.io/schemas/knowlify/knowlify-post-v1-videos-uuid-retry-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Knowlify Context](https://apis.io/jsonld/knowlify/knowlify-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Knowlify API Rules](https://apis.io/rules/knowlify/knowlify-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Knowlify Authentication](https://apis.io/security/knowlify/knowlify-authentication/)
+- [Knowlify Domain Security](https://apis.io/security/knowlify/knowlify-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Knowlify Scopes](https://apis.io/scopes/knowlify/knowlify-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Knowlify Plans Pricing](https://apis.io/plans/knowlify/knowlify-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Knowlify Rate Limits](https://apis.io/rate-limits/knowlify/knowlify-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.knowlify.com/)
+- [Documentation](https://docs.knowlify.com/)
+- [Getting started](https://docs.knowlify.com/)
+- [API reference](https://docs.knowlify.com/api-reference/introduction)
+- [Pricing](https://knowlify.com/plans)
+- [Blog](https://knowlify.com/articles)
+- [Terms of service](https://knowlify.com/terms-of-service)
+- [Privacy policy](https://knowlify.com/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/knowlify/](https://apis.io/providers/knowlify/).
+**Kin Score 60.0** — strong · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 68.3 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 61.7 |
+
+**Agent readiness 47.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 29.1** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/knowlify/](https://apis.io/providers/knowlify/).
 
 ## How this profile is made
 
